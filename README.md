@@ -1,4 +1,5 @@
 # Job Application Tracker Portal 🚀
+<img width="1919" height="921" alt="P1 Outout-2" src="https://github.com/user-attachments/assets/2d344c88-b77f-4bce-aa6c-aff2b4b4187b" />
 
 ## 📋 Project Overview
 
